@@ -1,0 +1,3 @@
+[submodule "src/arctic_shift"]
+	path = src/arctic_shift
+	url = https://github.com/ArthurHeitmann/arctic_shift.git
