@@ -9,4 +9,4 @@ OR post_title ~* '\m(india|indian|indians|desi|subcontinent|hindu|bollywood|toll
 OR post_body ~* '\m(india|indian|indians|desi|subcontinent|hindu|bollywood|tollywood|kollywood|mollywood|south asian|punjabi|punjab|mumbai|bombay|delhi|banglore|bangaluru|modi|bjp|inc|kerala|brown|kolkota|culcutta|bharat|hindustan|indo\-|inr|rupees|rupee|lakh|crore|rbi|nse|bse|sensex|upi|\.in|site\:in|hindi|dravidic|dravida|jain|kashmir|ladakh|masala)\M'
 OR parent_chain ~* '\m(india|indian|indians|desi|subcontinent|hindu|bollywood|tollywood|kollywood|mollywood|south asian|punjabi|punjab|mumbai|bombay|delhi|banglore|bangaluru|modi|bjp|inc|kerala|brown|kolkota|culcutta|bharat|hindustan|indo\-|inr|rupees|rupee|lakh|crore|rbi|nse|bse|sensex|upi|\.in|site\:in|hindi|dravidic|dravida|jain|kashmir|ladakh|masala)\M';
 
-ALTER TABLE ADD PRIMARY KEY(id);
+ALTER TABLE comments_first_pass ADD PRIMARY KEY(id);
